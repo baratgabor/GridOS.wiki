@@ -14,7 +14,7 @@ After you have the **MDK-SE** plugin set up, and opened the solution in Visual S
 - Later, if you wish to change the deployment settings, e.g. enable minifying:
   - Right-click the project, and select the **MDK Script Options** command.
   - Re-deploy the project after you changed the settings.
-- After deployment, open the **Control Panel** in the game, select a **Programmable Block**, open the code editor, select the **Browse Scripts** button, and select the topmost script in the list.
+- After deployment, open the **Control Panel** in the game, select a **Programmable Block**, open the code editor, select the **Browse Scripts** button, and select the script (`GridOS.DeployTest`) in the list.
 - Click **OK** to compile and start running the script.
 
 ## Setting up controls in the game
