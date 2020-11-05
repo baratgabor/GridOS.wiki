@@ -1,4 +1,4 @@
-To understand the deployment of GridOS, which is obviously a prerequisite of running it, see XX
+To understand the deployment of GridOS, which is normally a prerequisite of running it, see [Deploying the script](https://github.com/baratgabor/GridOS/wiki/Deploying-the-script).
 
 ## Simple facts of the system:
 - GridOS uses three navigation commands: **Up**, **Down**, and **Select**.
@@ -18,7 +18,7 @@ To understand the deployment of GridOS, which is obviously a prerequisite of run
     - **Lcd1Down**
     - **Lcd1Select**
 
-# Setup steps
+## Setup steps
 
 - Load the GridOS script into a Programmable Block.
 - Add an LCD to the system. For this you have two options:
