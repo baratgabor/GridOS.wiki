@@ -19,7 +19,7 @@ After you have the **MDK-SE** plugin set up, and opened the solution in Visual S
 
 ## Setting up controls in the game
 
-added soon
+See: [Setting up in-game controls](https://github.com/baratgabor/GridOS/wiki/Setting-up-in-game-controls)
 
 # Functionality included in the integrated deploy test project
 
